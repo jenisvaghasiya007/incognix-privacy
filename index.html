@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Incognix — Privacy Policy</title>
+<meta name="description" content="Privacy Policy for the Incognix private browser &amp; encrypted Vault app. Your browsing data and encrypted Vault files stay on your device.">
+<style>
+  :root {
+    --bg: #FAF8F2;
+    --card: #FFFFFF;
+    --ink: #181A20;
+    --muted: #5A6070;
+    --accent: #127A76;
+    --accent-2: #633C70;
+    --line: #E6E3DA;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.65;
+    font-size: 17px;
+  }
+  .wrap { max-width: 780px; margin: 0 auto; padding: 0 20px 72px; }
+  header {
+    background: linear-gradient(135deg, var(--accent), var(--accent-2));
+    color: #fff;
+    padding: 48px 20px 40px;
+    text-align: center;
+  }
+  header .brand {
+    font-size: 14px;
+    letter-spacing: 3.2px;
+    text-transform: uppercase;
+    font-weight: 700;
+    opacity: 0.92;
+  }
+  header h1 { margin: 10px 0 6px; font-size: 31px; font-weight: 800; letter-spacing: -0.3px; }
+  header p { margin: 0; opacity: 0.92; font-size: 15px; }
+  main {
+    background: var(--card);
+    margin-top: -20px;
+    border-radius: 16px;
+    box-shadow: 0 10px 40px rgba(24, 26, 32, 0.08);
+    padding: 32px 28px;
+  }
+  h2 { font-size: 20px; margin: 32px 0 10px; letter-spacing: -0.2px; }
+  h2:first-of-type { margin-top: 8px; }
+  p, li { color: var(--ink); }
+  ul { padding-left: 22px; }
+  li { margin: 6px 0; }
+  a { color: var(--accent); }
+  .tldr {
+    background: rgba(18, 122, 118, 0.08);
+    border: 1px solid rgba(18, 122, 118, 0.24);
+    border-radius: 12px;
+    padding: 16px 18px;
+    margin: 4px 0 10px;
+  }
+  .tldr strong { color: var(--accent); }
+  hr { border: none; border-top: 1px solid var(--line); margin: 30px 0; }
+  footer { text-align: center; color: var(--muted); font-size: 14px; margin-top: 24px; }
+  @media (max-width: 520px) {
+    body { font-size: 16px; }
+    header h1 { font-size: 25px; }
+    main { padding: 24px 18px; }
+  }
+</style>
+</head>
+<body>
+  <header>
+    <div class="brand">Incognix</div>
+    <h1>Privacy Policy</h1>
+    <p>Last updated: December 3, 2026</p>
+  </header>
+
+  <div class="wrap">
+    <main>
+      <div class="tldr">
+        <strong>The short version:</strong> Incognix has no user accounts and no developer-operated tracking servers.
+        Your bookmarks, tab workspaces, downloads, offline articles, and AES-256 encrypted Vault stay on your own device.
+        Incognix Pro subscriptions are processed directly by Apple through the App Store.
+      </div>
+
+      <p>This Privacy Policy explains how the Incognix application ("Incognix", "the app", "we", "us", or "our")
+      handles your information on iOS and macOS. By using Incognix, you agree to the practices described in this policy.</p>
+
+      <h2>1. Information We Collect</h2>
+      <p><strong>Incognix does not collect, sell, or store personal data on our own servers.</strong> Incognix has no accounts,
+      no sign-in, and no remote database containing your browsing activity, search queries, or files.</p>
+      <p>When you visit third-party websites or choose a search engine (such as DuckDuckGo or Google), those websites
+      and search providers receive your network request directly from your device under their own privacy policies.</p>
+
+      <h2>2. Data Stored Locally on Your Device</h2>
+      <p>Depending on the features you use, the following data is stored solely in private, sandboxed storage on your device:</p>
+      <ul>
+        <li><strong>Normal browsing data:</strong> Bookmarks, folders, tab workspaces, shortcuts, and normal-mode history (which you can search, delete, or clear anytime via Privacy Reset).</li>
+        <li><strong>Private browsing:</strong> Private tabs run inside an isolated non-persistent WebKit data store, record no local history, and discard private downloads/previews when Private mode ends or when Privacy Reset runs.</li>
+        <li><strong>Encrypted Vault (iOS):</strong> Files imported or saved to Vault are encrypted on-device using AES-256-GCM. Keys remain in the iOS Keychain protected by Face ID, Touch ID, Optic ID, or your device passcode. Temporary preview caches are excluded from backups and wiped automatically when closed, locked, or backgrounded.</li>
+        <li><strong>Downloads &amp; Reading Mode:</strong> Downloaded files, background transfer manifests (normal mode only), offline saved articles, paragraph bookmarks/highlights, and reading preferences stay locally on your device.</li>
+      </ul>
+
+      <h2>3. Content Blocking &amp; Privacy Reports</h2>
+      <p>Incognix compiles tracker and ad-blocking lists (<code>WKContentRuleList</code>) and evaluates per-site privacy grades locally on your device.
+      Visited URLs and tracker counts are never uploaded to us.</p>
+
+      <h2>4. In-App Purchases &amp; Subscriptions</h2>
+      <p>Incognix offers optional auto-renewing Pro subscriptions (Monthly and Annual) through Apple's App Store (StoreKit).
+      Apple processes all payment, billing, renewal, and refund details under Apple's Privacy Policy. We do not receive your
+      credit card or billing address; Incognix verifies your entitlement status locally via Apple's StoreKit transactions.</p>
+
+      <h2>5. Advertising</h2>
+      <p>Incognix does not currently display third-party behavioral ads or request cross-app tracking permissions. If advertising
+      (such as Google AdMob) is introduced for the Free tier in a future update, ads will remain disabled in Private browsing and
+      for Pro subscribers, and any applicable disclosures or consent prompts will be presented prior to activation.</p>
+
+      <h2>6. Device Permissions</h2>
+      <ul>
+        <li><strong>Face ID / Device Passcode (iOS):</strong> Requested only when unlocking your encrypted Vault or saving protected downloads directly into Vault.</li>
+      </ul>
+
+      <h2>7. Children's Privacy</h2>
+      <p>Incognix is a general-audience private browser and does not knowingly collect personal information from children under 13.</p>
+
+      <h2>8. Your Controls &amp; Data Retention</h2>
+      <ul>
+        <li>Use one-tap <strong>Privacy Reset</strong> (or its automatic background timer) to close private tabs, clear site data/cookies/caches/history as configured, and lock your Vault immediately.</li>
+        <li>Delete individual bookmarks, history items, downloads, offline articles, or Vault files directly in the app.</li>
+        <li>Uninstalling Incognix permanently removes local app data from your device.</li>
+      </ul>
+
+      <h2>9. Changes to This Policy</h2>
+      <p>We may update this Privacy Policy as Incognix evolves. Updates will be reflected by the "Last updated" date above.</p>
+
+      <h2>10. Contact Us</h2>
+      <p>If you have questions about this Privacy Policy or Incognix's privacy practices, please contact us at:</p>
+      <p><a href="mailto:jenisvaghasiya073@gmail.com">jenisvaghasiya073@gmail.com</a> · <a href="support.html">Support</a></p>
+
+      <hr>
+      <footer>
+        &copy; 2026 Incognix. All rights reserved.
+      </footer>
+    </main>
+  </div>
+</body>
+</html>
