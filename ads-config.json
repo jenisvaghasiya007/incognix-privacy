@@ -1,0 +1,50 @@
+{
+  "ads_enabled": true,
+  "app_id": "ca-app-pub-7374817947571683~5724046376",
+  "placements": {
+    "app_open": {
+      "enabled": false,
+      "ad_unit_id": "ca-app-pub-7374817947571683/5794977377"
+    },
+    "home_banner": {
+      "enabled": true,
+      "ad_unit_id": "ca-app-pub-7374817947571683/6278580145"
+    },
+    "search_banner": {
+      "enabled": true,
+      "ad_unit_id": "ca-app-pub-7374817947571683/5867837405"
+    },
+    "home_native": {
+      "enabled": true,
+      "ad_unit_id": ""
+    },
+    "saved_banner": {
+      "enabled": false,
+      "ad_unit_id": "ca-app-pub-7374817947571683/6976197104"
+    },
+    "settings_banner1": {
+      "enabled": false,
+      "ad_unit_id": "ca-app-pub-7374817947571683/4350033761"
+    },
+    "settings_banner2": {
+      "enabled": false,
+      "ad_unit_id": "ca-app-pub-7374817947571683/4275233330"
+    },
+    "downloads_interstitial": {
+      "enabled": true,
+      "ad_unit_id": "ca-app-pub-7374817947571683/2387436593"
+    },
+    "offline_reading_interstitial": {
+      "enabled": false,
+      "ad_unit_id": "ca-app-pub-7374817947571683/5644476126"
+    },
+    "vault_interstitial": {
+      "enabled": false,
+      "ad_unit_id": "ca-app-pub-7374817947571683/5943859021"
+    },
+    "fire_interstitial": {
+      "enabled": false,
+      "ad_unit_id": "ca-app-pub-7374817947571683/7906135390"
+    }
+  }
+}
